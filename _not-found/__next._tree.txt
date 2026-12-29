@@ -1,4 +1,4 @@
 :HL["/dashboard-freunde/_next/static/chunks/2-8hmbf3wv9se.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"SoMg_K3iIKQIRfQnIVLvy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"37y0TiYdsU71RsizwDQlJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
