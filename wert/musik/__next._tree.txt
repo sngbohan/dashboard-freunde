@@ -1,9 +1,8 @@
-:HL["/dashboard-freunde/_next/static/chunks/1vcrsrjcchmw8.css","style"]
+:HL["/dashboard-freunde/_next/static/chunks/2-8hmbf3wv9se.css","style"]
 :HL["/dashboard-freunde/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/dashboard-freunde/_next/static/media/1161364fd42bb995-s.p.38eumgkwyr26c.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/dashboard-freunde/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/dashboard-freunde/_next/static/chunks/2iwv-g99f3uh3.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"key","t":"d","k":"musik","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"wert","h":131168,"c":"$Q2"}]]
-0:{"b":"N0fXbDDM8t_QBsEXc01Ul","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"OOjhB68dciVC_xSnA3BIl","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

@@ -1,4 +1,4 @@
-:HL["/dashboard-freunde/_next/static/chunks/1vcrsrjcchmw8.css","style"]
+:HL["/dashboard-freunde/_next/static/chunks/2-8hmbf3wv9se.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"N0fXbDDM8t_QBsEXc01Ul","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"OOjhB68dciVC_xSnA3BIl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
