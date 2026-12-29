@@ -3,4 +3,4 @@
 :HL["/dashboard-freunde/_next/static/media/1161364fd42bb995-s.p.38eumgkwyr26c.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/dashboard-freunde/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"37y0TiYdsU71RsizwDQlJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"9JZdAxYihajMQYWu_66HF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
